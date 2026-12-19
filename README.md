@@ -10,7 +10,7 @@ Live Demo
 
 Want to try PantryPal?
 
-🍃 Open PantryPal – "https://pantrypalsmartkitchenassistant.streamlit.app/"
+🍃 Open PantryPal – Your Smart Kitchen Assistant
 
 You can explore the application and see how it helps turn available kitchen ingredients into recipe ideas.
 
