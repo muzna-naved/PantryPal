@@ -6,6 +6,14 @@ Sometimes we buy groceries and forget about certain ingredients until they expir
 
 That's where **PantryPal** comes in!
 
+Live Demo
+
+Want to try PantryPal?
+
+🍃 Open PantryPal – "https://pantrypalsmartkitchenassistant.streamlit.app/"
+
+You can explore the application and see how it helps turn available kitchen ingredients into recipe ideas.
+
 ## What does PantryPal do?
 
 PantryPal helps users turn their available kitchen ingredients into meal ideas instead of letting them go to waste.
